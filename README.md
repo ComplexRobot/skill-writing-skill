@@ -21,7 +21,3 @@ git clone https://github.com/ComplexRobot/skill-writing-skill ~/.hermes/skills/s
 - Ask the agent to create or change a skill. It loads this skill on its own.
 - Run `/skill-writing` with nothing after it. The agent reviews the current session and updates your skills with what it learned.
 - Ask the agent to audit or restructure a whole skill. It lists the skill's topics and asks you which to keep, move to a separate file or remove.
-
-## License
-
-[MIT-0](LICENSE)
