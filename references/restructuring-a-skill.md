@@ -16,7 +16,7 @@ Read this when asked to audit, shorten, polish or restructure a whole skill. It 
 - Use only terms the user has seen. Name a tool by what it does and where it lives, and define any word of your own before using it in a choice.
 - When the user answers with a question, answer it from the source text, then ask the same decision again.
 - When two of the user's answers conflict, describe the conflict and ask. Do not pick one.
-- Check a description of a tool against its own documentation before putting it in a question. A wrong one-line summary gets corrected by the user and costs a round.
+- Check a description of a tool against its own documentation before putting it in a question.
 
 ## Pitfalls
 

@@ -42,6 +42,7 @@ A choice is open when the change would remove or move existing text, when two ru
 - Use no project-specific names. Replace a project, file, function, tool or language that holds for one project with the general term, or cut the rule.
 - Never attribute a rule to the user ("the user wants", "the user says", "this user prefers"). State it as a general rule, or drop it when it would not stand as one.
 - Tell no story of past incidents.
+- State the rule and stop. Do not follow it with a sentence about what goes wrong when it is broken.
 - Write complete sentences that are also concise. One instruction per sentence. Do not shorten by dropping articles, verbs or subjects, and do not join three rules with commas.
 - Keep general delegation knowledge (model choice, effort levels, harness mechanics) out of a task's main file. It is not that task's procedure.
 
