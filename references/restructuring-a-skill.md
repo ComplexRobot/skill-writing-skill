@@ -8,7 +8,7 @@ Read this when asked to audit, shorten, polish or restructure a whole skill. It 
 2. List the topics the skill covers, each in one sentence. Ask the user about every topic through `clarify`, five questions per call, with three choices: keep it in the main file, move it to a separate file that the main file points to, or remove it. Do this before any drafting. Never decide placement for the user and never file off-topic material into reference files unasked: moving it keeps it alive.
 3. List the contradictions that have real sides. Ask the user which side stands for each one through `clarify`, with the contradiction explained inside the question text. Do not propose a table of rulings for approval. Settle wording and placement without asking, in line with the answers.
 4. Write the main file fresh from the procedure, using the old text as material. Do not carry old sentences forward one by one, and do not require that nothing is lost: a rule that every old line needs a destination produces a compressed copy of the old file.
-5. Show the result as a broad summary by topic. Give the full list of changes only when asked. Install through one `skill_manage` call after the go-ahead.
+5. Read every file of the draft in full, including the files that subagents wrote. Then show the result as a broad summary by topic. Give the full list of changes only when asked. Install through one `skill_manage` call after the go-ahead.
 
 ## Rules for the questions
 
