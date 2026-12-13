@@ -9,7 +9,7 @@ Follow this for every change to a skill: a new skill, an edit the user asked for
 
 ## What the file is for
 
-A skill file is the procedure for one recurring task, loaded only when that task comes up. Test every sentence three ways:
+A skill file is the procedure for one recurring task, loaded only when that task comes up. Do not use it to log what went wrong or what the user corrected. Test every sentence three ways:
 
 1. It is about this task. The main file holds the task's steps in order: what happens, who does it, what ends each step and what goes to the user.
 2. It changes behaviour. A capable agent would act differently without it. Leave out what an agent does unprompted and what a tool description, memory, the project's `AGENTS.md` or another skill already states.
